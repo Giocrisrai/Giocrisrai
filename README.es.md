@@ -41,7 +41,7 @@ Metodología y arnés de pruebas para evaluar la seguridad de agentes y aplicaci
 `OWASP LLM` `Red Teaming` `Prompt Injection` `Python` `Security`
 
 ### [pose6dof-transformers-diffusion](https://github.com/Giocrisrai/pose6dof-transformers-diffusion) — Estimación de Pose 6-DoF
-Tesis de Máster (UNIR 2026). Pipeline end-to-end: FoundationPose (Transformers, CVPR 2024) vs GDR-Net++ en benchmarks BOP, con Diffusion Policy para generación multi-modal de trayectorias de agarre. 300+ tests, bootstrap CI 95%, paquete publicado en PyPI ([`bop-bootstrap-ci`](https://pypi.org/project/bop-bootstrap-ci/)). **[Dashboard de resultados en vivo →](https://giocrisrai.github.io/pose6dof-transformers-diffusion/)**
+Tesis de Máster (UNIR 2026). Pipeline end-to-end: FoundationPose (Transformers, CVPR 2024) vs GDR-Net++ en benchmarks BOP, con una Diffusion Policy que genera trayectorias de agarre. Después de la tesis, en simulación: un muestreador destilado a un paso (3,9 ms de mediana en un M1) y el pick-and-place con apariencia aleatoria de 36 % a 92 % (sin distractores). 300+ tests, bootstrap CI 95%, paquete publicado en PyPI ([`bop-bootstrap-ci`](https://pypi.org/project/bop-bootstrap-ci/)). **[Dashboard de resultados en vivo →](https://giocrisrai.github.io/pose6dof-transformers-diffusion/)**
 
 `Transformers` `Diffusion Models` `PyTorch` `SE(3) Lie Groups` `BOP Benchmark` `ROS 2`
 
@@ -56,7 +56,7 @@ Detección YOLO26 entrenada fuera del robot y desplegada con TensorRT en una Jet
 `YOLO` `TensorRT` `ROS` `Jetson` `RL`
 
 ### [Revisor de código con IA](https://github.com/Giocrisrai/teaching_assistant_in_code_review) — Corrección de código con rúbrica
-Aplicación web que evalúa código de estudiantes contra una rúbrica con Google Gemini y entrega puntaje por criterio, retroalimentación y nota final, exportable a PDF. React 19 + TypeScript, 24 pruebas, CI. **[Demo en vivo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
+Aplicación web que evalúa código de estudiantes contra una rúbrica con Google Gemini y entrega puntaje por criterio, retroalimentación y nota final, exportable a PDF. React 19 + TypeScript, 28 pruebas, CI. **[Demo en vivo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
 
 `React` `TypeScript` `Gemini` `EdTech` `Vitest`
 

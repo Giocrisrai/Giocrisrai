@@ -42,7 +42,7 @@ Methodology and test harness for assessing the security of LLM agents and applic
 `OWASP LLM` `Red Teaming` `Prompt Injection` `Python` `Security`
 
 ### [pose6dof-transformers-diffusion](https://github.com/Giocrisrai/pose6dof-transformers-diffusion) — 6-DoF pose estimation
-MSc thesis (UNIR, 2026). End-to-end pipeline: FoundationPose (Transformers, CVPR 2024) vs GDR-Net++ on BOP benchmarks, with Diffusion Policy for multi-modal grasp trajectory generation. 300+ tests, bootstrap 95% confidence intervals, and a package on PyPI ([`bop-bootstrap-ci`](https://pypi.org/project/bop-bootstrap-ci/)). **[Live results dashboard →](https://giocrisrai.github.io/pose6dof-transformers-diffusion/)**
+MSc thesis (UNIR, 2026). End-to-end pipeline: FoundationPose (Transformers, CVPR 2024) vs GDR-Net++ on BOP benchmarks, with a Diffusion Policy that generates grasp trajectories. After the thesis, in simulation: a distilled one-step sampler (3.9 ms median on an M1) and pick-and-place under random appearance from 36% to 92% (no distractors). 300+ tests, bootstrap 95% confidence intervals, and a package on PyPI ([`bop-bootstrap-ci`](https://pypi.org/project/bop-bootstrap-ci/)). **[Live results dashboard →](https://giocrisrai.github.io/pose6dof-transformers-diffusion/)**
 
 `Transformers` `Diffusion Models` `PyTorch` `SE(3) Lie Groups` `BOP Benchmark` `ROS 2`
 
@@ -57,7 +57,7 @@ YOLO26 detection trained off-robot and deployed with TensorRT on an end-of-life 
 `YOLO` `TensorRT` `ROS` `Jetson` `RL`
 
 ### [AI Code Reviewer](https://github.com/Giocrisrai/teaching_assistant_in_code_review) — Rubric-based grading of student code
-A web app that grades student code against a rubric with Google Gemini and returns per-criterion scores, feedback and a final grade, exportable to PDF. React 19 + TypeScript, 24 tests, CI. **[Live demo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
+A web app that grades student code against a rubric with Google Gemini and returns per-criterion scores, feedback and a final grade, exportable to PDF. React 19 + TypeScript, 28 tests, CI. **[Live demo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
 
 `React` `TypeScript` `Gemini` `EdTech` `Vitest`
 
