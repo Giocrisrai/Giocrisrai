@@ -73,6 +73,13 @@ Chat with PDFs, Word files, slides and audio. Answers are grounded on the retrie
 
 ---
 
+## Publications
+
+Pinto-Fuentes, G., González-Castro, C., **Godoy-Bonillo, G.** & Barrientos-Tereucan, G. (2026). [IA Generativa en la Retroalimentación Educativa: Transformación Académica mediante Evaluación Adaptativa Potenciada por IA](https://atenas.umcc.cu/index.php/atenas/article/view/3032). *Atenas*, 64, e10697.
+My contribution: software, data curation, validation, resources and visualization.
+
+---
+
 ## Open teaching
 
 I publish my Duoc UC course material as repositories that students run in Colab or Docker (in Spanish):
