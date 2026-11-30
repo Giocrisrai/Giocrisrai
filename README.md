@@ -47,7 +47,7 @@ MSc thesis (UNIR, 2026). End-to-end pipeline: FoundationPose (Transformers, CVPR
 `Transformers` `Diffusion Models` `PyTorch` `SE(3) Lie Groups` `BOP Benchmark` `ROS 2`
 
 ### krinoInsight — AI grading platform (applied research with Duoc UC)
-A platform that helps instructors grade student work against course rubrics. No feedback reaches a student without the instructor's approval. An institutional applied-research project with Duoc UC, where I am lead engineer. *Code and internal details are private.*
+A platform that helps instructors grade student work against course rubrics. No feedback reaches a student without the instructor's approval. An institutional applied-research project with Duoc UC, where I am lead engineer, ongoing. I co-presented it at Festival de Innovación y Futuro UC 2025; the team's work was also presented at CIIDES (UNAB) and at the 10th UC seminar on teaching innovation and research. *Code and internal details are private.*
 
 `LLMs` `Human-in-the-loop` `Azure` `EdTech`
 
