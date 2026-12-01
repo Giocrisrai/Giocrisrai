@@ -10,6 +10,7 @@ I build, ship and **operate** LLM systems in production: agents, RAG and multi-m
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Giocrisrai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/giocrisrai)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Giocrisrai-FF6C00?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/giocrisrai)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--9749--3918-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-9749-3918)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=koPbchMAAAAJ)
 [![Email](https://img.shields.io/badge/Email-contact@giocrisrai.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@giocrisrai.com)
 
 ---
