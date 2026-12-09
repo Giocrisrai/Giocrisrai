@@ -8,6 +8,7 @@ Ingeniería de IA para **sistemas en producción** — no prototipos, no demos.
 Verificación y seguridad de agentes LLM, visión por computador para robótica, y modelos predictivos para industrias reguladas.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-giocrisrai.com-0a6a79?style=flat-square)](https://giocrisrai.com)
+[![CV](https://img.shields.io/badge/Descargar%20CV-PDF-f59e0b?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://giocrisrai.com/cv/Giocrisrai_Godoy_AI_Engineer_CV.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Giocrisrai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/giocrisrai)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Giocrisrai-FF6C00?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/giocrisrai)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--9749--3918-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-9749-3918)
