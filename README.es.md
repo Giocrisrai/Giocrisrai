@@ -59,7 +59,7 @@ Detección YOLO26 entrenada fuera del robot y desplegada con TensorRT en una Jet
 `YOLO` `TensorRT` `ROS` `Jetson` `RL`
 
 ### [Revisor de código con IA](https://github.com/Giocrisrai/teaching_assistant_in_code_review) — Corrección de código con rúbrica
-Aplicación web que evalúa código de estudiantes contra una rúbrica con Google Gemini y entrega puntaje por criterio, retroalimentación y nota final, exportable a PDF. React 19 + TypeScript, 28 pruebas, CI. **[Demo en vivo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
+Aplicación web que evalúa código de estudiantes contra una rúbrica con Google Gemini y entrega puntaje por criterio, retroalimentación y nota final, exportable a PDF. Interfaz en inglés y español. React 19 + TypeScript, 36 pruebas, CI. **[Demo en vivo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
 
 `React` `TypeScript` `Gemini` `EdTech` `Vitest`
 

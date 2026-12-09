@@ -60,7 +60,7 @@ YOLO26 detection trained off-robot and deployed with TensorRT on an end-of-life 
 `YOLO` `TensorRT` `ROS` `Jetson` `RL`
 
 ### [AI Code Reviewer](https://github.com/Giocrisrai/teaching_assistant_in_code_review) — Rubric-based grading of student code
-A web app that grades student code against a rubric with Google Gemini and returns per-criterion scores, feedback and a final grade, exportable to PDF. React 19 + TypeScript, 28 tests, CI. **[Live demo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
+A web app that grades student code against a rubric with Google Gemini and returns per-criterion scores, feedback and a final grade, exportable to PDF. English / Spanish UI. React 19 + TypeScript, 36 tests, CI. **[Live demo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
 
 `React` `TypeScript` `Gemini` `EdTech` `Vitest`
 
