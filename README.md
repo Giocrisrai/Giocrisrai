@@ -81,6 +81,12 @@ Chat with PDFs, Word files, slides and audio. Answers are grounded on the retrie
 Pinto-Fuentes, G., González-Castro, C., **Godoy-Bonillo, G.** & Barrientos-Tereucan, G. (2026). [IA Generativa en la Retroalimentación Educativa: Transformación Académica mediante Evaluación Adaptativa Potenciada por IA](https://atenas.umcc.cu/index.php/atenas/article/view/3032). *Atenas*, 64, e10697.
 My contribution: software, data curation, validation, resources and visualization.
 
+Pinto-Fuentes, G., González-Castro, C., **Godoy-Bonillo, G.** & Barrientos-Tereucan, G. (2026). Krino Insight: retroalimentación asistida por IA generativa. *V CIIDES 2026*, Universidad Andrés Bello. Selected as a chapter for an edited volume by Dykinson (in preparation).
+
+Pinto-Fuentes, G., González-Castro, C., **Godoy-Bonillo, G.** & Barrientos-Tereucan, G. (2026). IA generativa en la retroalimentación educativa. *XXXVIII Congreso Chileno de Educación en Ingeniería (SOCHEDI 2026)*, Universidad Católica de Temuco.
+
+Full record: [ORCID](https://orcid.org/0000-0002-9749-3918) · [Google Scholar](https://scholar.google.com/citations?user=koPbchMAAAAJ)
+
 ---
 
 ## Open teaching
