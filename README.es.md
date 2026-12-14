@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**AI Engineer** · LLM Security & Assurance · Puerto Montt, Chile
+**AI Engineer** · Agentes LLM y RAG en producción · Entrega de cara al cliente (forward-deployed) · Seguridad de LLM · Puerto Montt, Chile
 
 Ingeniería de IA para **sistemas en producción** — no prototipos, no demos.
 Verificación y seguridad de agentes LLM, visión por computador para robótica, y modelos predictivos para industrias reguladas.
@@ -20,6 +20,8 @@ Verificación y seguridad de agentes LLM, visión por computador para robótica,
 Ingeniero de IA con formación en Mecatrónica, Magíster en Inteligencia Artificial y Magíster en Ingeniería Matemática y Computación (tesis defendida, 2026). Construyo y **opero** sistemas de IA en producción: una plataforma de evaluación con LLM que corre en Azure, desarrollada como investigación aplicada con Duoc UC, auditorías de seguridad de agentes conversacionales para empresas chilenas, robótica autónoma en el borde (Jetson + TensorRT) y estimación de pose 6-DoF con Transformers. Hoy soy profesor e investigador en Duoc UC e ingeniero de datos en MTsolutions (IIoT para manufactura).
 
 La diferencia que me importa: **no solo pruebo sistemas de IA, los mantengo corriendo con usuarios e incidentes reales.**
+
+Disponible para cargos de Senior AI Engineer, Forward Deployed Engineer y seguridad de IA, y para consultorías. Español e inglés.
 
 ---
 

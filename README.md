@@ -2,9 +2,9 @@
 
 **English** · [Español](README.es.md)
 
-**AI Engineer** · LLM Agents in Production · LLM Security & Red Teaming · Puerto Montt, Chile (UTC-3/-4) · Remote worldwide
+**AI Engineer** · LLM Agents & RAG in Production · Forward-Deployed Delivery · LLM Security & Red Teaming · Puerto Montt, Chile (UTC-3/-4) · Remote worldwide
 
-I build, ship and **operate** LLM systems in production: agents, RAG and multi-model pipelines with real users. I also audit them — security assessments of LLM agents mapped to the OWASP Top 10 for LLM Applications.
+I build, ship and **operate** LLM systems in production: agents, RAG and multi-model pipelines with real users. I also audit them — security assessments of LLM agents mapped to the OWASP Top 10 for LLM Applications — and I work directly with the client teams who will use and operate what I build.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-giocrisrai.com-0a6a79?style=flat-square)](https://giocrisrai.com)
 [![CV](https://img.shields.io/badge/Download%20CV-PDF-f59e0b?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://giocrisrai.com/cv/Giocrisrai_Godoy_AI_Engineer_CV.pdf)
@@ -20,7 +20,7 @@ AI engineer with a Mechatronics Engineering background, an MSc in Artificial Int
 
 What I care about: **I don't only test AI systems, I keep them running — with real users and real incidents.**
 
-Open to senior AI Engineer, LLM Engineer and AI Security roles, and to consulting engagements. English and Spanish.
+Open to senior AI Engineer, Forward Deployed Engineer and AI Security roles, and to consulting engagements. English and Spanish.
 
 ---
 
