@@ -39,6 +39,43 @@ Open to senior AI Engineer, Forward Deployed Engineer and AI Security roles, and
 
 ## Featured projects
 
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://giocrisrai.github.io/agent-assurance/"><img src="assets/agent-assurance.webp" alt="Sample security report with findings by severity" width="100%"></a>
+<b>agent-assurance</b><br>
+<sub>Security tests for LLM agents, mapped to the OWASP LLM Top 10<br><a href="https://giocrisrai.github.io/agent-assurance/"><b>Live demo</b></a> · <a href="https://github.com/Giocrisrai/agent-assurance">Code</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://giocrisrai.github.io/pose6dof-transformers-diffusion/"><img src="assets/pose6dof.webp" alt="Thesis results dashboard" width="100%"></a>
+<b>6-DoF pose estimation</b><br>
+<sub>Transformers and diffusion models for robotic bin picking<br><a href="https://giocrisrai.github.io/pose6dof-transformers-diffusion/"><b>Live demo</b></a> · <a href="https://github.com/Giocrisrai/pose6dof-transformers-diffusion">Code</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://giocrisrai.github.io/teaching_assistant_in_code_review/"><img src="assets/code-reviewer.webp" alt="Sample evaluation report with score and grade" width="100%"></a>
+<b>AI Code Reviewer</b><br>
+<sub>Rubric-based grading of student code with Gemini<br><a href="https://giocrisrai.github.io/teaching_assistant_in_code_review/"><b>Live demo</b></a> · <a href="https://github.com/Giocrisrai/teaching_assistant_in_code_review">Code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://giocrisrai.github.io/chatpdfgio/"><img src="assets/chatpdfgio.webp" alt="Retrieval demo: a question and its ranked passages" width="100%"></a>
+<b>ChatPDFGio</b><br>
+<sub>Full-stack RAG whose answers cite their sources<br><a href="https://giocrisrai.github.io/chatpdfgio/"><b>Live demo</b></a> · <a href="https://github.com/Giocrisrai/chatpdfgio">Code</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy"><img src="assets/duckietown.webp" alt="Simulator frame: lane following and a stop line" width="100%"></a>
+<b>Duckietown DB21-J4</b><br>
+<sub>YOLO26 with TensorRT on a Jetson Nano, 397 tests<br><a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy">Code</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Giocrisrai/guitar-practice-trainer"><img src="assets/guitar.webp" alt="Practice screen with a scrolling note lane" width="100%"></a>
+<b>guitar-practice-trainer</b><br>
+<sub>Real-time pitch detection for guitar practice<br><a href="https://github.com/Giocrisrai/guitar-practice-trainer">Code</a></sub>
+</td>
+</tr>
+</table>
+
 ### [agent-assurance](https://github.com/Giocrisrai/agent-assurance) — Security testing for LLM agents
 Methodology and test harness for assessing the security of LLM agents and applications in production, distilled from real audits. Mapped to the OWASP LLM Top 10. Five probes, a CLI, a client-ready report, CI on Python 3.11–3.13, on PyPI as [`llm-agent-assurance`](https://pypi.org/project/llm-agent-assurance/) · [DOI](https://doi.org/10.5281/zenodo.24698791). **[See a sample report →](https://giocrisrai.github.io/agent-assurance/)**
 
