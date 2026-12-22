@@ -16,7 +16,7 @@ I build, ship and **operate** LLM systems in production: agents, RAG and multi-m
 
 ---
 
-AI engineer with a Mechatronics Engineering background, an MSc in Artificial Intelligence and an MSc in Mathematical Engineering & Computation (thesis defended, 2026). 10+ years of engineering across manufacturing, mining, environmental consulting and education. Currently professor and applied researcher at Duoc UC, and Data Engineer at MTsolutions (IIoT for manufacturing).
+AI engineer with a Mechatronics Engineering background, an MSc in Artificial Intelligence and an MSc in Mathematical Engineering & Computation (thesis defended in 2026, one course remaining). 10+ years of engineering across manufacturing, mining, environmental consulting and education. Currently professor and applied researcher at Duoc UC, and Data Engineer at MTsolutions (IIoT for manufacturing).
 
 What I care about: **I don't only test AI systems, I keep them running — with real users and real incidents.**
 
@@ -66,7 +66,7 @@ Open to senior AI Engineer, Forward Deployed Engineer and AI Security roles, and
 <td width="33%" valign="top">
 <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy"><img src="assets/duckietown.webp" alt="Simulator frame: lane following and a stop line" width="100%"></a>
 <b>Duckietown DB21-J4</b><br>
-<sub>YOLO26 with TensorRT on a Jetson Nano, 397 tests<br><a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy">Code</a></sub>
+<sub>YOLO26 with TensorRT on a Jetson Nano, 397 tests<br><a href="https://huggingface.co/spaces/giocrisrai/duckiebot-detector"><b>Live demo</b></a> · <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy">Code</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Giocrisrai/guitar-practice-trainer"><img src="assets/guitar.webp" alt="Practice screen with a scrolling note lane" width="100%"></a>

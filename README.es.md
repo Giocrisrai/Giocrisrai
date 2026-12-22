@@ -17,7 +17,7 @@ Verificación y seguridad de agentes LLM, visión por computador para robótica,
 
 ---
 
-Ingeniero de IA con formación en Mecatrónica, Magíster en Inteligencia Artificial y Magíster en Ingeniería Matemática y Computación (tesis defendida, 2026). Construyo y **opero** sistemas de IA en producción: una plataforma de evaluación con LLM que corre en Azure, desarrollada como investigación aplicada con Duoc UC, auditorías de seguridad de agentes conversacionales para empresas chilenas, robótica autónoma en el borde (Jetson + TensorRT) y estimación de pose 6-DoF con Transformers. Hoy soy profesor e investigador en Duoc UC e ingeniero de datos en MTsolutions (IIoT para manufactura).
+Ingeniero de IA con formación en Mecatrónica, Magíster en Inteligencia Artificial y Magíster en Ingeniería Matemática y Computación (tesis defendida en 2026, resta una asignatura). Construyo y **opero** sistemas de IA en producción: una plataforma de evaluación con LLM que corre en Azure, desarrollada como investigación aplicada con Duoc UC, auditorías de seguridad de agentes conversacionales para empresas chilenas, robótica autónoma en el borde (Jetson + TensorRT) y estimación de pose 6-DoF con Transformers. Hoy soy profesor e investigador en Duoc UC e ingeniero de datos en MTsolutions (IIoT para manufactura).
 
 La diferencia que me importa: **no solo pruebo sistemas de IA, los mantengo corriendo con usuarios e incidentes reales.**
 
@@ -67,7 +67,7 @@ Disponible para cargos de Senior AI Engineer, Forward Deployed Engineer y seguri
 <td width="33%" valign="top">
 <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy"><img src="assets/duckietown.webp" alt="Cuadro del simulador: seguimiento de carril y línea de detención" width="100%"></a>
 <b>Duckietown DB21-J4</b><br>
-<sub>YOLO26 con TensorRT en una Jetson Nano, 397 pruebas<br><a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy">Código</a></sub>
+<sub>YOLO26 con TensorRT en una Jetson Nano, 397 pruebas<br><a href="https://huggingface.co/spaces/giocrisrai/duckiebot-detector"><b>Demo en vivo</b></a> · <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy">Código</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Giocrisrai/guitar-practice-trainer"><img src="assets/guitar.webp" alt="Pantalla de práctica con el carril de notas" width="100%"></a>
