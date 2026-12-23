@@ -32,7 +32,7 @@ Disponible para cargos de Senior AI Engineer, Forward Deployed Engineer y seguri
 | **AI Assurance & Seguridad de LLM** | Auditoría de agentes conversacionales mapeada a OWASP Top 10 for LLM Applications y NIST AI RMF: prompt injection, fuga de system prompt, agencia excesiva, consumo no acotado. → [`agent-assurance`](https://github.com/Giocrisrai/agent-assurance) |
 | **IA generativa en producción** | Plataforma de corrección con IA y human-in-the-loop, desarrollada con Duoc UC sobre Azure. Triage clínico conversacional (web + WhatsApp). Video generativo con Veo 3.1. |
 | **Computer Vision & Robótica** | Estimación de pose 6-DoF con Transformers (FoundationPose) y Diffusion Models sobre benchmarks BOP. Duckiebot autónomo: YOLO26 → TensorRT en Jetson Nano (mAP50 0.937). |
-| **IA para industrias reguladas** | Modelos predictivos ambientales para acuicultura (series temporales oceanográficas, modelo CROCO-OCEAN), mantenimiento predictivo industrial. |
+| **IA para industrias reguladas** | Alerta temprana de temperatura y oxígeno del mar para centros de salmón, con un pronóstico público diario: [`Fjordwatch`](https://giocrisrai.github.io/aquaculture-environmental-forecasting/). Mantenimiento predictivo industrial. |
 | **Desarrollo con agentes de IA** | Trabajo a diario con agentes de programación (Claude Code CLI, subagentes, herramientas MCP), respaldado por tests automatizados y revisión de código. También enseño a usarlos: [`taller-ia-agentes-biblioteca`](https://github.com/Giocrisrai/taller-ia-agentes-biblioteca). |
 | **Data Engineering & MLOps** | Kedro, Airflow, Docker, FastAPI, CI/CD, observabilidad. Sistemas reproducibles de prototipo a producción. |
 
@@ -67,12 +67,19 @@ Disponible para cargos de Senior AI Engineer, Forward Deployed Engineer y seguri
 <td width="33%" valign="top">
 <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy"><img src="assets/duckietown.webp" alt="Cuadro del simulador: seguimiento de carril y línea de detención" width="100%"></a>
 <b>Duckietown DB21-J4</b><br>
-<sub>YOLO26 con TensorRT en una Jetson Nano, 397 pruebas<br><a href="https://huggingface.co/spaces/giocrisrai/duckiebot-detector"><b>Demo en vivo</b></a> · <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy">Código</a></sub>
+<sub>YOLO26 con TensorRT en una Jetson Nano, 404 pruebas<br><a href="https://huggingface.co/spaces/giocrisrai/duckiebot-detector"><b>Demo en vivo</b></a> · <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy">Código</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Giocrisrai/guitar-practice-trainer"><img src="assets/guitar.webp" alt="Pantalla de práctica con el carril de notas" width="100%"></a>
 <b>guitar-practice-trainer</b><br>
 <sub>Detección de tono en tiempo real para practicar guitarra<br><a href="https://github.com/Giocrisrai/guitar-practice-trainer">Código</a></sub>
+</td>
+</tr>
+<tr>
+<td colspan="3" valign="top">
+<a href="https://giocrisrai.github.io/aquaculture-environmental-forecasting/"><img src="assets/fjordwatch.webp" alt="Ilustración de una jaula de salmones en un fiordo" width="100%"></a>
+<b>Fjordwatch</b><br>
+<sub>Pronóstico a siete días de la temperatura del mar para centros de salmón del sur de Chile, y el oxígeno que necesitarán los peces<br><a href="https://giocrisrai.github.io/aquaculture-environmental-forecasting/"><b>Panel en vivo</b></a> · <a href="https://giocrisrai.github.io/aquaculture-environmental-forecasting/explainer.mp4">Video</a> · <a href="https://github.com/Giocrisrai/aquaculture-environmental-forecasting">Código</a></sub>
 </td>
 </tr>
 </table>
@@ -87,18 +94,23 @@ Tesis de Máster (UNIR 2026). Pipeline end-to-end: FoundationPose (Transformers,
 
 `Transformers` `Diffusion Models` `PyTorch` `SE(3) Lie Groups` `BOP Benchmark` `ROS 2`
 
+### [Fjordwatch](https://github.com/Giocrisrai/aquaculture-environmental-forecasting) — Alerta temprana para centros de salmón
+Pronóstico a siete días de la temperatura del mar en cinco zonas de cultivo del sur de Chile, y el oxígeno que necesitará el salmón. Una tarea diaria compara modelos estadísticos con Chronos-3 en fechas pasadas que no han visto y publica el error medido: entre 8 y 13 % menos que suponer que nada cambia. Bandas conformales, API REST, servidor MCP para agentes de IA y Docker. Todavía no se ha probado en un centro. Nació de mi tesis de máster de 2021. **[El pronóstico de hoy →](https://giocrisrai.github.io/aquaculture-environmental-forecasting/)**
+
+`Series de tiempo` `Predicción conformal` `MCP` `FastAPI` `Acuicultura`
+
 ### krinoInsight — Plataforma de corrección con IA (investigación aplicada con Duoc UC)
 Plataforma que apoya a los docentes en la corrección de entregas con rúbricas por asignatura. Ningún feedback llega al estudiante sin el visto bueno del docente. Proyecto institucional de investigación aplicada con Duoc UC, donde soy líder técnico, en curso. Lo copresenté en el Festival de Innovación y Futuro UC 2025. Con el equipo soy coautor de la comunicación «Krino Insight: retroalimentación asistida por IA generativa», presentada en el V CIIDES 2026 (congreso internacional, UNAB) y seleccionada como capítulo de un libro de la editorial Dykinson (en preparación), y de la ponencia «IA generativa en la retroalimentación educativa», presentada en SOCHEDI 2026, el XXXVIII Congreso Chileno de Educación en Ingeniería (Universidad Católica de Temuco); además, recibí el certificado de ponente del IV CIIDES 2025. El trabajo del equipo también se presentó en el 10° Seminario de Innovación e Investigación Docente UC. *Código y detalles internos privados.*
 
 `LLMs` `Human-in-the-loop` `Azure` `EdTech`
 
 ### [Duckietown DB21-J4](https://github.com/Giocrisrai/duckietown-db21j4-autonomy) — Stack de autonomía modernizado
-Detección YOLO26 entrenada fuera del robot y desplegada con TensorRT en una Jetson Nano EOL (mAP50 0.937), seguimiento de carril por visión clásica, planificación A*/BFS, entorno Gymnasium + PPO. 397 tests y simulación sin robot.
+Detección YOLO26 entrenada fuera del robot y desplegada con TensorRT en una Jetson Nano EOL (mAP50 0.937), seguimiento de carril por visión clásica, planificación A*/BFS, entorno Gymnasium + PPO. 404 tests y simulación sin robot.
 
 `YOLO` `TensorRT` `ROS` `Jetson` `RL`
 
 ### [Revisor de código con IA](https://github.com/Giocrisrai/teaching_assistant_in_code_review) — Corrección de código con rúbrica
-Aplicación web que evalúa código de estudiantes contra una rúbrica con Google Gemini y entrega puntaje por criterio, retroalimentación y nota final, exportable a PDF. Interfaz en inglés y español. React 19 + TypeScript, 36 pruebas, CI. **[Demo en vivo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
+Aplicación web que evalúa código de estudiantes contra una rúbrica con Google Gemini y entrega puntaje por criterio, retroalimentación y nota final, exportable a PDF. Interfaz en inglés y español. React 19 + TypeScript, 77 pruebas, CI. **[Demo en vivo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
 
 `React` `TypeScript` `Gemini` `EdTech` `Vitest`
 
@@ -108,7 +120,7 @@ Software libre para practicar guitarra en macOS con el cable Rocksmith Real Tone
 `DSP` `Detección de tono` `Python` `FastAPI` `React`
 
 ### [chatpdfgio](https://github.com/Giocrisrai/chatpdfgio) — RAG full-stack
-Chatea con PDF, Word, presentaciones y audio. Las respuestas se fundamentan en los pasajes recuperados y citan sus páginas de origen. FastAPI + OpenAI + Pinecone + Streamlit, con un backend local que corre sin conexión, 34 pruebas y CI. **[Probar la demo de búsqueda en el navegador →](https://giocrisrai.github.io/chatpdfgio/)**
+Chatea con PDF, Word, presentaciones y audio. Las respuestas se fundamentan en los pasajes recuperados y citan sus páginas de origen. FastAPI + OpenAI + Pinecone + Streamlit, con un backend local que corre sin conexión, 49 pruebas y CI. **[Probar la demo de búsqueda en el navegador →](https://giocrisrai.github.io/chatpdfgio/)**
 
 `RAG` `FastAPI` `OpenAI` `Pinecone` `Docker`
 

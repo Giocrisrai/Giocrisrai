@@ -32,7 +32,7 @@ Open to senior AI Engineer, Forward Deployed Engineer and AI Security roles, and
 | **Generative AI in production** | An AI grading platform with human-in-the-loop, developed with Duoc UC on Azure. Conversational clinical triage (web + WhatsApp). Generative video with Veo 3.1. |
 | **Agentic software development** | I work daily with AI coding agents (Claude Code CLI, subagents, MCP tools), backed by automated tests and code review. I also teach it: [`taller-ia-agentes-biblioteca`](https://github.com/Giocrisrai/taller-ia-agentes-biblioteca). |
 | **Computer vision & robotics** | 6-DoF pose estimation with Transformers (FoundationPose) and Diffusion Models on BOP benchmarks. Autonomous Duckiebot: YOLO26 → TensorRT on a Jetson Nano (mAP50 0.937). |
-| **AI for regulated industries** | Predictive environmental models for aquaculture (oceanographic time series, CROCO-OCEAN model) and industrial predictive maintenance. |
+| **AI for regulated industries** | Early warning of sea temperature and oxygen for salmon farms, with a daily public forecast: [`Fjordwatch`](https://giocrisrai.github.io/aquaculture-environmental-forecasting/). Industrial predictive maintenance. |
 | **Data engineering & MLOps** | Kedro, Airflow, Docker, FastAPI, CI/CD, observability. Reproducible systems from prototype to production. |
 
 ---
@@ -66,12 +66,19 @@ Open to senior AI Engineer, Forward Deployed Engineer and AI Security roles, and
 <td width="33%" valign="top">
 <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy"><img src="assets/duckietown.webp" alt="Simulator frame: lane following and a stop line" width="100%"></a>
 <b>Duckietown DB21-J4</b><br>
-<sub>YOLO26 with TensorRT on a Jetson Nano, 397 tests<br><a href="https://huggingface.co/spaces/giocrisrai/duckiebot-detector"><b>Live demo</b></a> · <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy">Code</a></sub>
+<sub>YOLO26 with TensorRT on a Jetson Nano, 404 tests<br><a href="https://huggingface.co/spaces/giocrisrai/duckiebot-detector"><b>Live demo</b></a> · <a href="https://github.com/Giocrisrai/duckietown-db21j4-autonomy">Code</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Giocrisrai/guitar-practice-trainer"><img src="assets/guitar.webp" alt="Practice screen with a scrolling note lane" width="100%"></a>
 <b>guitar-practice-trainer</b><br>
 <sub>Real-time pitch detection for guitar practice<br><a href="https://github.com/Giocrisrai/guitar-practice-trainer">Code</a></sub>
+</td>
+</tr>
+<tr>
+<td colspan="3" valign="top">
+<a href="https://giocrisrai.github.io/aquaculture-environmental-forecasting/"><img src="assets/fjordwatch.webp" alt="Illustration of a salmon pen in a fjord" width="100%"></a>
+<b>Fjordwatch</b><br>
+<sub>Seven-day sea temperature forecasts for salmon farms in southern Chile, and the oxygen the fish will need<br><a href="https://giocrisrai.github.io/aquaculture-environmental-forecasting/"><b>Live dashboard</b></a> · <a href="https://giocrisrai.github.io/aquaculture-environmental-forecasting/explainer.mp4">Video</a> · <a href="https://github.com/Giocrisrai/aquaculture-environmental-forecasting">Code</a></sub>
 </td>
 </tr>
 </table>
@@ -86,18 +93,23 @@ MSc thesis (UNIR, 2026). End-to-end pipeline: FoundationPose (Transformers, CVPR
 
 `Transformers` `Diffusion Models` `PyTorch` `SE(3) Lie Groups` `BOP Benchmark` `ROS 2`
 
+### [Fjordwatch](https://github.com/Giocrisrai/aquaculture-environmental-forecasting) — Early warning for salmon farms
+Seven-day sea temperature forecasts for five farming areas in southern Chile, and the oxygen salmon will need. A daily job compares statistical models with Chronos-3 on past days they have not seen and publishes the measured error: 8–13% better than assuming no change. Conformal bands, REST API, MCP server for AI agents, Docker. Not yet tested at a farm. It grew out of my 2021 MSc thesis. **[Today's forecast →](https://giocrisrai.github.io/aquaculture-environmental-forecasting/)**
+
+`Time Series` `Conformal Prediction` `MCP` `FastAPI` `Aquaculture`
+
 ### krinoInsight — AI grading platform (applied research with Duoc UC)
 A platform that helps instructors grade student work against course rubrics. No feedback reaches a student without the instructor's approval. An institutional applied-research project with Duoc UC, where I am the technical lead, ongoing. I co-presented it at Festival de Innovación y Futuro UC 2025. With the team, I co-authored the paper «Krino Insight: retroalimentación asistida por IA generativa», presented at the V CIIDES 2026 international conference (UNAB) and selected as a chapter for an edited volume by Dykinson (in preparation), and the paper «IA generativa en la retroalimentación educativa», presented at SOCHEDI 2026, the 38th Chilean Congress on Engineering Education (Universidad Católica de Temuco); I was also a certified presenter at the IV CIIDES 2025. The team's work was also presented at the 10th UC seminar on teaching innovation and research. *Code and internal details are private.*
 
 `LLMs` `Human-in-the-loop` `Azure` `EdTech`
 
 ### [Duckietown DB21-J4](https://github.com/Giocrisrai/duckietown-db21j4-autonomy) — Modernized autonomy stack
-YOLO26 detection trained off-robot and deployed with TensorRT on an end-of-life Jetson Nano (mAP50 0.937), classical-vision lane following, A*/BFS planning, a Gymnasium + PPO environment. 397 tests and simulation without the robot.
+YOLO26 detection trained off-robot and deployed with TensorRT on an end-of-life Jetson Nano (mAP50 0.937), classical-vision lane following, A*/BFS planning, a Gymnasium + PPO environment. 404 tests and simulation without the robot.
 
 `YOLO` `TensorRT` `ROS` `Jetson` `RL`
 
 ### [AI Code Reviewer](https://github.com/Giocrisrai/teaching_assistant_in_code_review) — Rubric-based grading of student code
-A web app that grades student code against a rubric with Google Gemini and returns per-criterion scores, feedback and a final grade, exportable to PDF. English / Spanish UI. React 19 + TypeScript, 36 tests, CI. **[Live demo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
+A web app that grades student code against a rubric with Google Gemini and returns per-criterion scores, feedback and a final grade, exportable to PDF. English / Spanish UI. React 19 + TypeScript, 77 tests, CI. **[Live demo →](https://giocrisrai.github.io/teaching_assistant_in_code_review/)**
 
 `React` `TypeScript` `Gemini` `EdTech` `Vitest`
 
@@ -107,7 +119,7 @@ Free software to practice guitar on macOS with the Rocksmith Real Tone cable: re
 `DSP` `Pitch Detection` `Python` `FastAPI` `React`
 
 ### [chatpdfgio](https://github.com/Giocrisrai/chatpdfgio) — Full-stack RAG
-Chat with PDFs, Word files, slides and audio. Answers are grounded on the retrieved passages and cite their source pages. FastAPI + OpenAI + Pinecone + Streamlit, with a local backend that runs offline, 34 tests and CI. **[Try the in-browser retrieval demo →](https://giocrisrai.github.io/chatpdfgio/)**
+Chat with PDFs, Word files, slides and audio. Answers are grounded on the retrieved passages and cite their source pages. FastAPI + OpenAI + Pinecone + Streamlit, with a local backend that runs offline, 49 tests and CI. **[Try the in-browser retrieval demo →](https://giocrisrai.github.io/chatpdfgio/)**
 
 `RAG` `FastAPI` `OpenAI` `Pinecone` `Docker`
 
